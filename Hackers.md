@@ -36,25 +36,8 @@ Los equipos tigre tienen el potencial de servir de ayuda a todos. No sólo estos
 
 **Beneficios**
 
-Los consumidores también se benefician de los piratas informáticos en un nivel más personal. Dado que la mayoría del hackeo se ha# Hackers
+Los consumidores también se benefician de los piratas informáticos en un nivel más personal. Dado que la mayoría del hackeo se hace en el campo de la programación de computadoras y la mayoría de los hackers creen en compartir libremente la información, han creado enormes repositorios de software de código abierto. Esto permite a los consumidores utilizar software no comercial con características similares a las versiones comerciales. OpenOffice, por ejemplo, compite con Microsoft Word y se distribuye libremente. Dado que el código fuente está disponible, también se ha mejorado continuamente gracias a los hackers de todo el mundo. Muchas distribuciones Linux, incluyendo el Proyecto K12 Linux Terminal Server, se utilizan para ayudar a los distritos escolares a ahorrar dinero que tendría que ser gastado en licencias de software.
 
-**Hacker**
-
-Un hacker es una persona que por sus avanzados conocimientos en el área de informática tiene un desempeño extraordinario en el tema y es capaz de realizar muchas actividades desafiantes e ilícitas desde un ordenador.Un Hacker en plenitud tiene la capacidad de dominar en un buen porcentaje varios aspectos como: lenguajes de programación, manipulación de hadware & software, telecomunicaciones, y demás; todo esto lo pueden realizar para lucrarse, darse a conocer, por motivación, pasatiempo o para realizar actividades sin fines lucrativos.
-
-De forma errónea se ha catalogado a los hackers como una sola comunidad, sin embargo existe una clasificación dentro de ellos que separa las intenciones de cada uno. Veamos en seguida dichas clasificaciones que nos servirán para entender sus propósitos.
-
-![](https://cdn3.computerhoy.com/sites/computerhoy.com/files/styles/fullcontent/public/novedades/hackers_tipos_hacker.jpg?itok=3E-I7G89)
-que hace un hacker?**
-
-Un hacker es alguien que descubre las debilidades de un computador o de una red informática, aunque el término puede aplicarse ce en el campo de la programación de computadoras y la mayoría de los hackers creen en compartir libremente la información, han creado enormes repositorios de software de código abierto. Esto permite a los consumidores utilizar software no comercial con características similares a las versiones comerciales. OpenOffice, por ejemplo, compite con Microsoft Word y se distribuye libremente. Dado que el código fuente está disponible, también se ha mejorado continuamente gracias a los hackers de todo el mundo. Muchas distribuciones Linux, incluyendo el Proyecto K12 Linux Terminal Server, se utilizan para ayudar a los distritos escolares a ahorrar dinero que tendría que ser gastado en licencias de software.
-
-![](http://blog.capacityacademy.com/wp-content/uploads/2016/02/network-engineer22.jpg)
-
-**¿Qué es lo que hace un hacker?**
-
-Un hacker es alguien que descubre las debilidades de un computador o de una red informática, aunque el término puede aplicarse ce en el campo de la programación de computadoras y la mayoría de los hackers creen en compartir libremente la información, han creado enormes repositorios de software de código abierto. Esto permite a los consumidores utilizar software no comercial con características similares a las versiones comerciales. OpenOffice, por ejemplo, compite con Microsoft Word y se distribuye libremente. Dado que el código fuente está disponible, también se ha mejorado continuamente gracias a los hackers de todo el mundo. Muchas distribuciones Linux, incluyendo el Proyecto K12 Linux Terminal Server, se utilizan para ayudar a los distritos escolares a ahorrar dinero que tendría que ser gastado en licencias de software.
-
-![](http://blog.capacityacademy.com/wp-content/uploads/2016/02/network-engineer22.jpg)
+![](https://www.trecebits.com/wp-content/uploads/2018/03/jaquer.jpg)
 
  
